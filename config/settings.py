@@ -40,7 +40,6 @@ INSTALLED_APPS = [
 
     #apps
     'api.apps.ApiConfig',
-    'db.apps.DbConfig'
 ]
 
 MIDDLEWARE = [
