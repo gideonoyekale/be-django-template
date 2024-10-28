@@ -1,6 +1,5 @@
 from functools import wraps
 from rest_framework.exceptions import AuthenticationFailed, PermissionDenied
-from rest_framework import status
 
 
 def validate_permission(permissions):
