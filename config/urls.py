@@ -27,6 +27,7 @@ from rest_framework_simplejwt import views as jwt_views
 
 urlpatterns = [
     path('admin', admin.site.urls),
+    path("api/docs/schema", SpectacularAPIView.as_view(), name="schema"),
     path(
         "api/docs/swagger",
         SpectacularSwaggerView.as_view(url_name="schema"),
