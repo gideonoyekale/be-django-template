@@ -1,5 +1,5 @@
-from .permissions import ModelPermissions
 from .jwt import SIMPLE_JWT
+from .permissions import ModelPermissions
 from .rest_framework import REST_FRAMEWORK
 
 
