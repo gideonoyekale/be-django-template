@@ -141,4 +141,4 @@ from config.packages import ( # noqa
     REST_FRAMEWORK, 
     SIMPLE_JWT, 
     SPECTACULAR_SETTINGS,
-)
+) # noqa
