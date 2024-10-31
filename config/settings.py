@@ -133,4 +133,5 @@ STATIC_URL = "static/"
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
-from config.packages import * # noqa
+
+from config.packages import ModelPermissions, REST_FRAMEWORK, SIMPLE_JWT # noqa
