@@ -102,7 +102,7 @@ LOGGING = {
             'level': 'INFO',
         },
         '': {  
-            'handlers': ['null'],
+            'handlers': ['console', 'file'],
             'level': 'DEBUG',
         },
     },
