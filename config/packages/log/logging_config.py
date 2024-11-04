@@ -11,7 +11,7 @@ LOGS_DIR = os.path.join(BASE_DIR, 'logs')
 try:
     os.makedirs(LOGS_DIR, exist_ok=True)
 except OSError as e:
-    print(f"Error creating logs directory: {e}")
+    logging.exception(f"Error creating logs directory: {e}")
 
 # Generate log filename with timestamp
 LOG_FILENAME = os.path.join(LOGS_DIR, 'django.log')
@@ -64,14 +64,6 @@ LOGGING = {
             'filename': LOG_FILENAME,
             'when': 'midnight',
             'backupCount': 7,
-            'formatter': 'detailed',
-        },
-        'rotating_file': {
-            'level': 'INFO',
-            'class': 'logging.handlers.RotatingFileHandler',
-            'filename': LOG_FILENAME,
-            'maxBytes': 1024*1024*5,  # 5 MB
-            'backupCount': 5,
             'formatter': 'detailed',
         },
         'mail_admins': {
