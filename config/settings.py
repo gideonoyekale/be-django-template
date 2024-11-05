@@ -141,4 +141,5 @@ from config.packages import ( # noqa
     REST_FRAMEWORK, # noqa
     SIMPLE_JWT, # noqa
     SPECTACULAR_SETTINGS, # noqa
+    CELERY_CONFIG # noqa
 ) # noqa

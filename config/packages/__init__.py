@@ -3,6 +3,8 @@ from .jwt import SIMPLE_JWT
 from .permissions import ModelPermissions
 from .rest_framework import REST_FRAMEWORK
 from .docs import SPECTACULAR_SETTINGS
+from .celery import CELERY_CONFIG
+
 
 
 __all__ = [
@@ -10,5 +12,7 @@ __all__ = [
     "ModelPermissions",
     "REST_FRAMEWORK",
     "SIMPLE_JWT",
-    "SPECTACULAR_SETTINGS"
+    "SPECTACULAR_SETTINGS",
+    "CELERY_CONFIG"
 ]
+
