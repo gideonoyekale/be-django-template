@@ -12,5 +12,5 @@ __all__ = [
     "ModelPermissions",
     "REST_FRAMEWORK",
     "SIMPLE_JWT",
-    "SPECTACULAR_SETTINGS"
+    "SPECTACULAR_SETTINGS",
 ]

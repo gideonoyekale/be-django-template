@@ -1,6 +1,5 @@
 ## Testing in Django REST Project
 
-
 ### 1. Libraries for Testing
 
 The Django framework provides a built-in testing suite that we can leverage for our project. Additionally, we can use the following third-party libraries to enhance your testing capabilities:
@@ -13,7 +12,7 @@ The Django framework provides a built-in testing suite that we can leverage for 
 
 ### 2. Strategy and Guidelines for Unit Testing
 
-Unit tests should focus on verifying the behavior of individual parts or functions in the application. 
+Unit tests should focus on verifying the behavior of individual parts or functions in the application.
 That's why will call them unit
 Here are some guidelines for writing effective unit tests:
 
@@ -72,8 +71,8 @@ Focus on achieving high coverage in the following areas:
 - All custom manager and query methods
 - All utility functions and helper methods
 
-
 ### 5. Integration Testing
+
 Integration tests should focus on verifying the interactions and data flow between different components or modules in the application. This is very crucial to ensure that the individual parts of the system work correctly when integrated together. Here are some guidelines for effective integration testing:
 Test Endpoints and API Interactions
 

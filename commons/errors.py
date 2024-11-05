@@ -17,7 +17,7 @@ class APIExceptionFormatter(ExceptionFormatter):
             "status": False,
             "type": error_response.type,
             "message": ERROR_TYPE_MESSAGE_MAP[error_response.type],
-            "errors": error_response.errors
+            "errors": error_response.errors,
         }
 
 
