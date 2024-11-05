@@ -1,5 +1,5 @@
 from datetime import timedelta
-from decouple import confign as env_config
+from decouple import config as env_config
 
 SIMPLE_JWT = {
     "ACCESS_TOKEN_LIFETIME": timedelta(

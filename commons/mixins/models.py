@@ -34,7 +34,7 @@ class UserHistoryModelMixin(models.Model):
         on_delete=models.SET_NULL,
         related_name="%(app_label)s_%(class)s_created_by",
         to=settings.AUTH_USER_MODEL,
-        null=False,
+        null=True,
         help_text=_("User who created the object"),
     )
     updated_by = models.ForeignKey(
