@@ -1,0 +1,17 @@
+pytest
+pytest-django
+pytest-cov
+pytest-mock
+asynctest
+asyncmock
+wheel
+setuptools
+twine
+pytest-env
+localstack-client
+faker
+ruf
+pre-commit
+python-decouple
+python-dotenv
+pytest-xdist

@@ -143,11 +143,11 @@ REDIS_URL = env_config("REDIS_URL")
 CELERY_BROKER_CONNECTION_RETRY_ON_STARTUP = True
 
 
-from config.packages import ( # noqa
-    DRF_STANDARDIZED_ERRORS, # noqa
-    LOGGING, # noqa
-    ModelPermissions, # noqa
-    REST_FRAMEWORK, # noqa
-    SIMPLE_JWT, # noqa
-    SPECTACULAR_SETTINGS, # noqa
-) # noqa
+from config.packages import (  # noqa
+    DRF_STANDARDIZED_ERRORS,  # noqa
+    LOGGING,  # noqa
+    ModelPermissions,  # noqa
+    REST_FRAMEWORK,  # noqa
+    SIMPLE_JWT,  # noqa
+    SPECTACULAR_SETTINGS,  # noqa
+)  # noqa
