@@ -8,8 +8,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOGS_DIR = os.path.join(BASE_DIR, "logs")
 try:
     os.makedirs(LOGS_DIR, exist_ok=True)
-except OSError as e:
-    logging.exception(f"Error creating logs directory: {e}")
+except OSError:
+    logging.exception("Error creating logs directory")
 
 # Generate log filename with timestamp
 LOG_FILENAME = os.path.join(LOGS_DIR, "django.log")
