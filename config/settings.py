@@ -43,6 +43,7 @@ DJANGO_APPS = [
 THIRD_PARTY_APPS = [
     "rest_framework",
     "rest_framework_simplejwt",
+    "drf_standardized_errors",
 ]
 
 LOCAL_APPS = []
@@ -134,4 +135,4 @@ STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 
-from config.packages import ModelPermissions, REST_FRAMEWORK, SIMPLE_JWT # noqa
+from config.packages import DRF_STANDARDIZED_ERRORS, ModelPermissions, REST_FRAMEWORK, SIMPLE_JWT # noqa
