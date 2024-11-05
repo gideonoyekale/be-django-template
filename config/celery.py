@@ -10,9 +10,9 @@ app = Celery("config",)
 
 # Configure Celery using settings from Django settings.py.
 app.config_from_object("django.conf:settings", namespace="CELERY")
-app.conf.event_serializer = "pickle"
-app.conf.task_serializer = "pickle"
-app.conf.result_serializer = "pickle"
+app.conf.event_serializer = "json"
+app.conf.task_serializer = "json"
+app.conf.result_serializer = "json"
 app.conf.accept_content = ["application/json", "application/x-python-serialize"]
 
 # Load tasks from all registered Django app configs.
