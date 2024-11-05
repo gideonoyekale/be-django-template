@@ -4,6 +4,7 @@ async-timeout==5.0.0
 attrs==24.2.0
 billiard==4.2.1
 celery==5.4.0
+
 cfgv==3.4.0
 click==8.1.7
 click-didyoumean==0.3.1
@@ -15,6 +16,7 @@ djangorestframework==3.15.2
 djangorestframework-simplejwt==5.3.1
 drf-spectacular==0.27.2
 drf-standardized-errors==0.14.1
+
 filelock==3.16.1
 identify==2.6.1
 inflection==0.5.1
