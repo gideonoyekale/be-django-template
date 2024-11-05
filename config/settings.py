@@ -18,7 +18,7 @@ from decouple import config as env_config
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
 # configure Django to consider modules directory as parent of all apps.
-sys.path.insert(0, os.path.join(BASE_DIR, "modules"))
+sys.path.insert(0, os.path.join(BASE_DIR, "api"))
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.0/howto/deployment/checklist/
