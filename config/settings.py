@@ -9,22 +9,25 @@ https://docs.djangoproject.com/en/5.0/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.0/ref/settings/
 """
-
+import os
+import sys
 from pathlib import Path
-from decouple import config
+from decouple import config as env_config
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
+# configure Django to consider modules directory as parent of all apps.
+sys.path.insert(0, os.path.join(BASE_DIR, "api"))
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = config("SECRET_KEY")
+SECRET_KEY = env_config("SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = config("DEBUG", cast=bool, default=False)
+DEBUG = env_config("DEBUG", cast=bool, default=False)
 
 ALLOWED_HOSTS = []
 
@@ -134,6 +137,10 @@ STATIC_URL = "static/"
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
+CELERY_BROKER_URL = env_config("CELERY_BROKER_URL")
+CELERY_RESULT_BACKEND = env_config("CELERY_RESULT_BACKEND")
+REDIS_URL = env_config("REDIS_URL")
+CELERY_BROKER_CONNECTION_RETRY_ON_STARTUP = True
 
 from config.packages import ( # noqa
     DRF_STANDARDIZED_ERRORS, # noqa
