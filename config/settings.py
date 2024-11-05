@@ -137,6 +137,7 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 from config.packages import ( # noqa
     DRF_STANDARDIZED_ERRORS, # noqa
+    LOGGING, # noqa
     ModelPermissions, # noqa
     REST_FRAMEWORK, # noqa
     SIMPLE_JWT, # noqa

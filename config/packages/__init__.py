@@ -1,4 +1,5 @@
 from .error_formatter import DRF_STANDARDIZED_ERRORS
+from .log import LOGGING
 from .jwt import SIMPLE_JWT
 from .permissions import ModelPermissions
 from .rest_framework import REST_FRAMEWORK
@@ -7,6 +8,7 @@ from .docs import SPECTACULAR_SETTINGS
 
 __all__ = [
     "DRF_STANDARDIZED_ERRORS",
+    "LOGGING",
     "ModelPermissions",
     "REST_FRAMEWORK",
     "SIMPLE_JWT",
